@@ -34,7 +34,7 @@ This skill reads and advises. It doesn't change the map unless the user asks.
 
 ### 1. Read it as a story
 
-Read the journeys left to right as sentences: "First they **_, then they _**".
+Read the journeys left to right as sentences: "First they **\_, then they \_**".
 Note where the story jumps, repeats, or stops early. Note who the story is
 about; if that isn't clear, it's the first finding.
 

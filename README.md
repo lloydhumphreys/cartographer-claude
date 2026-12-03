@@ -56,6 +56,10 @@ The plugin connects to Cartographer's MCP server at `https://cartographer.studio
 
 No environment variables or API keys required.
 
+### Paid plan
+
+Cartographer is a paid service, and new workspaces start on a free trial. When a workspace's trial or subscription has ended, tool results carry a "Subscription required" error.
+
 ## Privacy
 
 The plugin runs no local code. Its only network connection is the Cartographer MCP server above, which reads and writes the spaces, projects and cards in your Cartographer account when Claude calls its tools. Story map views open `https://cartographer.studio/embed/...` inside the conversation. See the [privacy policy](https://cartographer.studio/legal/privacy).

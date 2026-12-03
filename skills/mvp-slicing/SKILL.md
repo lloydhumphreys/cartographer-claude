@@ -59,7 +59,7 @@ Ask only for what's missing:
 ### 2. Find the walking skeleton (R1)
 
 For each step, choose the single simplest card that lets the story continue.
-Read the result as a story: "A user can **_, then _**, then \_\_\_." If a step
+Read the result as a story: "A user can **\_, then \_**, then \_\_\_." If a step
 has no card simple enough, write one ("Admin creates accounts by hand").
 Steps that aren't needed for the first outcome stay empty in R1; say so.
 
