@@ -45,7 +45,7 @@ An autonomous agent that builds an entire story map project from a product brief
 In Claude Code:
 
 ```
-/plugin install cartographer --marketplace lloydhumphreys/cartographer-claude
+/plugin install cartographer-projects --marketplace lloydhumphreys/cartographer-claude
 ```
 
 In claude.ai, Claude Desktop or Cowork, add Cartographer from **Customize > Plugins**.
