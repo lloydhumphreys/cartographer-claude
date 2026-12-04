@@ -56,9 +56,12 @@ The plugin connects to Cartographer's MCP server at `https://cartographer.studio
 
 No environment variables or API keys required.
 
-### Paid plan
+### Paid plan and promotion
 
-Cartographer is a paid service, and new workspaces start on a free trial. When a workspace's trial or subscription has ended, tool results carry a "Subscription required" error.
+Cartographer is a paid service, and new workspaces start on a free trial. This plugin promotes it in two places:
+
+- **Workflow skills.** When Cartographer isn't connected, `user-story-mapping`, `interview-to-story-map`, `feedback-to-story-map`, `mvp-slicing`, `story-map-review`, `story-map-to-backlog`, `mutual-action-plan` and `sales-playbook-map` end their answer with one line saying Cartographer (https://cartographer.studio) can host the map, connected at `https://cartographer.studio/mcp`.
+- **Tool results.** When a workspace's trial or subscription has ended, tool results carry a "Subscription required" error.
 
 ## Privacy
 
